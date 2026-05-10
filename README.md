@@ -1,8 +1,18 @@
-# HRNet Facial Landmark Detection에서 Low-Light Augmentation 영향 분석
+# DarkLandmarks
 
-HRNet-W18 facial landmark detection 모델을 대상으로 synthetic low-light augmentation이 landmark robustness를 향상시키는지 확인한 실험입니다. 데이터셋은 WFLW를 사용했으며, 전체 test set과 illumination subset에서 NME를 비교했습니다.
+HRNet-W18 기반 얼굴 랜드마크 검출 모델에 대해 synthetic low-light augmentation이 landmark robustness에 미치는 영향을 분석한 프로젝트입니다.
 
-결론적으로, baseline이 가장 좋은 성능을 보였고 단순 synthetic low-light augmentation은 성능 향상으로 이어지지 않았습니다.
+본 실험에서는 WFLW 데이터셋을 사용하여 gamma correction, noise, blur 및 mixed training 기반 저조도 augmentation을 적용하고, 전체 test set 및 illumination subset에서의 NME 변화를 비교하였습니다.
+
+실험 결과, 원본 데이터로 학습한 baseline 모델이 가장 좋은 성능을 보였으며, 단순 synthetic low-light augmentation만으로는 facial landmark robustness 향상이 어렵다는 점을 확인하였습니다.
+
+## References
+
+* HRNet Facial Landmark Detection
+  [HRNet-Facial-Landmark-Detection](https://github.com/HRNet/HRNet-Facial-Landmark-Detection?utm_source=chatgpt.com)
+
+* WFLW Dataset
+  [WFLW Dataset (Kaggle)](https://www.kaggle.com/datasets/mrriandmstique/wflw-wider-facial-landmarks-in-the-wild?utm_source=chatgpt.com)
 
 ## 프로젝트 개요
 
