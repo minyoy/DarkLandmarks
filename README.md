@@ -66,6 +66,9 @@ WFLW는 pose, expression, occlusion, blur, makeup, illumination 등 다양한 in
 | Gamma+Noise+Blur | normal + gamma_noise_blur | 6.57 | 6.57 |
 | Mix30 | normal 70% + low-light 30% | 6.45 | 6.39 |
 
+<img width="5970" height="1212" alt="comparison_result" src="https://github.com/user-attachments/assets/e62528fc-537e-4a60-87b1-8fdc2500f5be" />
+
+
 ## Result Analysis
 
 Baseline이 전체 test set과 illumination subset 모두에서 가장 낮은 NME를 기록했습니다. 이는 본 실험 조건에서 단순 synthetic low-light augmentation이 HRNet-W18의 저조도 강건성을 개선하지 못했음을 보여줍니다.
